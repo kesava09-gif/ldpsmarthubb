@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LDP Smart Hub | 100% Trusted Digital Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #22d3ee;
+            --secondary: #0ea5e9;
+            --success: #22c55e;
+            --dark: #020617;
+            --card: #0f172a;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: #f8fafc;
+        }
+
+        /* Trusted Badge Header */
+        .trust-bar {
+            background: var(--success);
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(2, 6, 23, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 8% 60px;
+            text-align: center;
+            background: radial-gradient(circle at center, #0c4a6e 0%, #020617 100%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #fff, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            line-height: 1.8;
+        }
+
+        /* Trust Section */
+        .trust-section {
+            padding: 40px 8%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .trust-item {
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid var(--success);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            color: var(--success);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Services Grid */
+        .services {
+            padding: 80px 8%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid #1e293b;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 15px;
+            background: var(--primary);
+            color: #020617;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 700;
+            margin-top: 20px;
+        }
+
+        /* Disclaimer/No Scam Section */
+        .no-scam {
+            background: #0f172a;
+            margin: 50px 8%;
+            padding: 40px;
+            border-radius: 24px;
+            border-left: 5px solid var(--success);
+        }
+
+        .no-scam h3 {
+            color: var(--success);
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 8%;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            padding: 15px 25px;
+            border-radius: 50px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="trust-bar">✓ VERIFIED & TRUSTED DIGITAL HUB</div>
+
+    <nav>
+        <div class="logo">LDP Smart Hub</div>
+        <div style="color: #64748b; font-size: 14px;">Contact: +91 8897189907</div>
+    </nav>
+
+    <header class="hero">
+        <h1>Genuine Services for a Better Career</h1>
+        <p>LDP Smart Hub is your one-stop destination for professional resumes, academic projects, and AI tools. We believe in quality, honesty, and timely delivery.</p>
+        
+        <div class="trust-section">
+            <div class="trust-item">● 100% Secure Payments</div>
+            <div class="trust-item">● No Hidden Charges</div>
+            <div class="trust-item">● Verified Work</div>
+        </div>
+    </header>
+
+    <section class="no-scam">
+        <h3>🛡️ Our Commitment: Zero Scams, Pure Quality</h3>
+        <p>Internet lo chala scams jaruguthunnayi ani maku telusu. But <strong>LDP Smart Hub</strong> meeda meeru nammakam unchachhu. We provide direct communication, transparent pricing, and 1:1 support for every order. Mee money mariyu mee time maku chala viluvainadi.</p>
+    </section>
+
+    <section class="services">
+        <div class="section-header">
+            <h2>Our Services & Pricing</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Professional Resume</h3>
+                <p>Job-winning ATS resumes tailored for your experience level.</p>
+                <div class="price">₹70 - ₹200</div>
+                <a href="https://wa.me/918897189907?text=I want a Professional Resume" class="btn">Start Your Order</a>
+            </div>
+
+            <div class="card" style="border-top: 4px solid var(--primary);">
+                <h3>Projects & Documents</h3>
+                <p>Complete support for Mini & Major projects with full documentation.</p>
+                <div class="price">₹300 - ₹1000</div>
+                <a href="https://wa.me/918897189907?text=I need help with Projects" class="btn">Inquire Now</a>
+            </div>
+
+            <div class="card">
+                <h3>AI Tools Solution</h3>
+                <p>Latest AI tools to automate your workflow and save hours of work.</p>
+                <div class="price">Smart Tech</div>
+                <a href="https://wa.me/918897189907?text=Tell me about AI Tools" class="btn">Explore More</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>LDP Smart Hub</strong></p>
+        <p>Owner: Keshava Nath | Location: India</p>
+        <p>Email: keshavakeshavnath954@gmail.com</p>
+        <p style="margin-top: 30px; font-size: 12px;">© 2026 LDP Smart Hub. Built with Trust & Quality.</p>
+    </footer>
+
+    <a href="https://wa.me/918897189907" class="whatsapp-btn">
+        <span>Chat on WhatsApp</span>
+    </a>
+
+</body>
+</html>
